@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="lv">
+<head>
+  <meta charset="UTF-8">
+  <title>E-veikala čatbots</title>
+
+  <style>
+    body { font-family: Arial; margin: 20px; }
+    #chatContainer {
+      height: 400px;
+      border: 1px solid #ccc;
+      padding: 10px;
+      overflow-y: auto;
+      background: #fafafa;
+    }
+    .user-msg {
+      text-align: right;
+      background: #d2f8d2;
+      padding: 8px;
+      border-radius: 8px;
+      margin: 6px;
+      display: inline-block;
+    }
+    .bot-msg {
+      text-align: left;
+      background: #eeeeee;
+      padding: 8px;
+      border-radius: 8px;
+      margin: 6px;
+      display: inline-block;
+    }
+    #inputRow {
+      margin-top: 10px;
+    }
+  </style>
+</head>
+<body>
+
+<h2>E-veikala čatbots</h2>
+
+<div id="chatContainer"></div>
+
+<div id="inputRow">
+  <input id="messageInput" type="text" placeholder="Raksti ziņu..." style="width:70%; padding:8px;">
+  <button id="sendBtn" style="padding:8px;">Sūtīt</button>
+</div>
+
+<script src="/static/js/chatbot.js"></script>
+
+</body>
+</html>
